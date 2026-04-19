@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trường Trung Học Phổ Thông Quốc Tế Gemini</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .nav-link {
+            transition: all 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: #3b82f6;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-10px);
+            transition: transform 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold text-xl">G</div>
+                <span class="text-xl font-bold text-gray-800">THPT GEMINI</span>
+            </div>
+            
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn" class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+
+            <!-- Desktop Menu -->
+            <ul class="hidden md:flex space-x-8 font-medium">
+                <li><a href="#home" class="nav-link">Trang chủ</a></li>
+                <li><a href="#about" class="nav-link">Giới thiệu</a></li>
+                <li><a href="#programs" class="nav-link">Chương trình học</a></li>
+                <li><a href="#news" class="nav-link">Tin tức</a></li>
+                <li><a href="#contact" class="nav-link">Liên hệ</a></li>
+            </ul>
+
+            <div class="hidden md:block">
+                <button class="bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 transition">Cổng thông tin</button>
+            </div>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t px-6 py-4 space-y-4 shadow-inner">
+            <a href="#home" class="block py-2">Trang chủ</a>
+            <a href="#about" class="block py-2">Giới thiệu</a>
+            <a href="#programs" class="block py-2">Chương trình học</a>
+            <a href="#news" class="block py-2">Tin tức</a>
+            <a href="#contact" class="block py-2 text-blue-600 font-bold">Liên hệ ngay</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient h-[600px] flex items-center text-white">
+        <div class="container mx-auto px-6 text-center md:text-left">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">Khơi Nguồn Tri Thức <br><span class="text-blue-400">Kiến Tạo Tương Lai</span></h1>
+            <p class="text-lg md:text-xl mb-8 max-w-2xl text-gray-200">Chào mừng bạn đến với môi trường giáo dục năng động, nơi mỗi học sinh đều được khuyến khích phát triển tiềm năng tối đa của mình.</p>
+            <div class="flex flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-4">
+                <a href="#about" class="bg-blue-600 text-white px-8 py-3 rounded-md text-center font-semibold hover:bg-blue-700 transition">Khám phá ngay</a>
+                <a href="#" class="bg-white text-gray-900 px-8 py-3 rounded-md text-center font-semibold hover:bg-gray-100 transition">Tuyển sinh 2024</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="py-12 bg-white border-b">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <h3 class="text-3xl font-bold text-blue-600">2500+</h3>
+                    <p class="text-gray-600 font-medium">Học sinh</p>
+                </div>
+                <div>
+                    <h3 class="text-3xl font-bold text-blue-600">150+</h3>
+                    <p class="text-gray-600 font-medium">Giáo viên</p>
+                </div>
+                <div>
+                    <h3 class="text-3xl font-bold text-blue-600">45</h3>
+                    <p class="text-gray-600 font-medium">Câu lạc bộ</p>
+                </div>
+                <div>
+                    <h3 class="text-3xl font-bold text-blue-600">100%</h3>
+                    <p class="text-gray-600 font-medium">Đậu đại học</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Chương Trình Đào Tạo</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Chúng tôi cung cấp lộ trình học tập toàn diện kết hợp giữa kiến thức hàn lâm và kỹ năng sống thực tế.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Program 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border border-gray-100 card-hover">
+                    <div class="w-14 h-14 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-microscope text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Khoa học & Kỹ thuật</h3>
+                    <p class="text-gray-600">Chương trình STEM nâng cao dành cho học sinh đam mê nghiên cứu khoa học và công nghệ.</p>
+                </div>
+
+                <!-- Program 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border border-gray-100 card-hover">
+                    <div class="w-14 h-14 bg-green-100 text-green-600 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-language text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Ngoại ngữ Quốc tế</h3>
+                    <p class="text-gray-600">Cam kết đầu ra IELTS 6.5+ và các chứng chỉ ngoại ngữ quốc tế như SAT, DELF.</p>
+                </div>
+
+                <!-- Program 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border border-gray-100 card-hover">
+                    <div class="w-14 h-14 bg-purple-100 text-purple-600 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-paint-brush text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Nghệ thuật & Thể thao</h3>
+                    <p class="text-gray-600">Phát triển năng khiếu cá nhân thông qua hơn 20 bộ môn nghệ thuật và câu lạc bộ thể thao.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News & Events -->
+    <section id="news" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-800">Tin tức & Sự kiện</h2>
+                    <p class="text-gray-600 mt-2">Cập nhật những hoạt động mới nhất tại trường</p>
+                </div>
+                <a href="#" class="text-blue-600 font-semibold hover:underline">Xem tất cả <i class="fas fa-arrow-right ml-1"></i></a>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- News Item -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md">
+                    <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Lễ tốt nghiệp" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-blue-600 uppercase">Sự kiện</span>
+                        <h4 class="text-lg font-bold mt-2 mb-3">Lễ Vinh Danh Học Sinh Xuất Sắc Học Kỳ I</h4>
+                        <p class="text-gray-600 text-sm mb-4">Hơn 500 học sinh có thành tích học tập ấn tượng đã được nhà trường khen thưởng tại hội trường lớn...</p>
+                        <p class="text-gray-400 text-xs">15 Tháng 04, 2024</p>
+                    </div>
+                </div>
+
+                <!-- News Item -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md">
+                    <img src="https://images.unsplash.com/photo-1544928147-79a2dbc1f389?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Ngày hội khoa học" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-green-600 uppercase">Hoạt động</span>
+                        <h4 class="text-lg font-bold mt-2 mb-3">Sôi Động Ngày Hội Khoa Học Gemini TechDay</h4>
+                        <p class="text-gray-600 text-sm mb-4">Học sinh khối 11 đã trình làng những mô hình robot tự hành và ứng dụng AI xử lý rác thải thông minh...</p>
+                        <p class="text-gray-400 text-xs">10 Tháng 04, 2024</p>
+                    </div>
+                </div>
+
+                <!-- News Item -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md">
+                    <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Trao đổi sinh viên" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-purple-600 uppercase">Thông báo</span>
+                        <h4 class="text-lg font-bold mt-2 mb-3">Ký Kết Hợp Tác Với Đại Học Melbourne</h4>
+                        <p class="text-gray-600 text-sm mb-4">Mở ra cơ hội trao đổi ngắn hạn và học bổng lên tới 50% cho học sinh có thành tích xuất sắc...</p>
+                        <p class="text-gray-400 text-xs">05 Tháng 04, 2024</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="bg-blue-600 rounded-2xl p-8 md:p-16 text-white flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold mb-6">Liên hệ Tuyển sinh</h2>
+                    <p class="text-blue-100 mb-8">Hãy để chúng tôi đồng hành cùng sự phát triển của con em bạn. Để lại thông tin để nhận tư vấn chi tiết về lộ trình học tập.</p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-4">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Đường Sáng Tạo, Quận 1, TP. Hồ Chí Minh</span>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <i class="fas fa-phone"></i>
+                            <span>028 1234 5678</span>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <i class="fas fa-envelope"></i>
+                            <span>tuyensinh@geminischool.edu.vn</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="md:w-1/2 w-full">
+                    <form id="contact-form" class="bg-white p-8 rounded-xl text-gray-800">
+                        <div class="mb-4">
+                            <label class="block text-sm font-semibold mb-2">Họ và tên phụ huynh</label>
+                            <input type="text" class="w-full border p-3 rounded-md focus:ring-2 focus:ring-blue-500 outline-none" placeholder="Nguyễn Văn A">
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-sm font-semibold mb-2">Số điện thoại</label>
+                            <input type="tel" class="w-full border p-3 rounded-md focus:ring-2 focus:ring-blue-500 outline-none" placeholder="0901234567">
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-sm font-semibold mb-2">Lời nhắn</label>
+                            <textarea class="w-full border p-3 rounded-md focus:ring-2 focus:ring-blue-500 outline-none h-24" placeholder="Tôi muốn tìm hiểu thông tin khối lớp..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-600 text-white font-bold py-3 rounded-md hover:bg-blue-700 transition">Gửi Thông Tin</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center space-x-2 mb-6">
+                        <div class="w-8 h-8 bg-blue-600 rounded flex items-center justify-center font-bold">G</div>
+                        <span class="text-xl font-bold">THPT GEMINI</span>
+                    </div>
+                    <p class="text-gray-400 max-w-sm mb-6">Chúng tôi tự hào là đơn vị giáo dục tiên phong trong việc áp dụng công nghệ và tư duy sáng tạo vào chương trình học chuẩn quốc tế.</p>
+                    <div class="flex space-x-4 text-xl">
+                        <a href="#" class="hover:text-blue-500 transition"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="hover:text-blue-500 transition"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="hover:text-blue-500 transition"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h5 class="font-bold mb-6 text-lg">Liên kết nhanh</h5>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#" class="hover:text-white">Lịch công tác</a></li>
+                        <li><a href="#" class="hover:text-white">Thư viện ảnh</a></li>
+                        <li><a href="#" class="hover:text-white">Cổng thông tin HS</a></li>
+                        <li><a href="#" class="hover:text-white">Cổng thông tin GV</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="font-bold mb-6 text-lg">Pháp lý</h5>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#" class="hover:text-white">Điều khoản sử dụng</a></li>
+                        <li><a href="#" class="hover:text-white">Chính sách bảo mật</a></li>
+                        <li><a href="#" class="hover:text-white">Sơ đồ trang</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-500 text-sm">
+                <p>&copy; 2024 Trường THPT Quốc Tế Gemini. Tất cả các quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Message Modal (Custom) -->
+    <div id="success-modal" class="fixed inset-0 bg-black bg-opacity-50 hidden z-[100] flex items-center justify-center p-4">
+        <div class="bg-white rounded-xl p-8 max-w-sm w-full text-center">
+            <div class="w-16 h-16 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                <i class="fas fa-check text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold text-gray-800 mb-2">Đã nhận thông tin!</h3>
+            <p class="text-gray-600 mb-6">Cảm ơn bạn đã quan tâm. Ban tuyển sinh sẽ liên hệ với bạn trong vòng 24h tới.</p>
+            <button onclick="closeModal()" class="w-full bg-blue-600 text-white font-bold py-2 rounded-md hover:bg-blue-700">Đóng</button>
+        </div>
+    </div>
+
+    <script>
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Contact Form Submission Handling
+        const contactForm = document.getElementById('contact-form');
+        const modal = document.getElementById('success-modal');
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            // Simulate API call
+            modal.classList.remove('hidden');
+            contactForm.reset();
+        });
+
+        function closeModal() {
+            modal.classList.add('hidden');
+        }
+
+        // Smooth Scroll adjustment for header height
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                const headerOffset = 80;
+                const elementPosition = targetElement.getBoundingClientRect().top;
+                const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                window.scrollTo({
+                    top: offsetPosition,
+                    behavior: "smooth"
+                });
+            });
+        });
+    </script>
+</body>
+</html>
